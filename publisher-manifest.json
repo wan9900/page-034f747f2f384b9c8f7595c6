@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "46b73d4deef762b203813ae7",
+  "owner": "wan9900",
+  "repo": "page-034f747f2f384b9c8f7595c6",
+  "title": "白嫖(Galaxy)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "034f747f2f384b9c8f7595c6",
+      "a": "白嫖(Galaxy)",
+      "b": "机场官网线路发布页",
+      "entity": "白嫖(Galaxy)",
+      "brand": "白嫖(Galaxy)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c200d8003cc1801b45f917880e5da5d41dcf5cd21527756ba6f73ed9cab61d4d",
+      "content": {
+        "primary_entity": "白嫖(Galaxy)",
+        "keyword1": "白嫖(Galaxy)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，白嫖(Galaxy) 面向跨境访问场景提供多档位加速订阅，节点覆盖常用地区，支持主流代理客户端导入订阅。基础版适合轻度浏览，旗舰版提供 IPLC 专线与流媒体解锁，团队版可满足多人多设备的高流量需求。按年付费更划算，可跟随客户端文档完成配置。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选档更灵活",
+          "AI_HERO_INTRO": "白嫖(Galaxy) 提供基础版、旗舰版和团队版三档加速订阅，流量从每月 100GB 到 1000GB，在线设备数从 3 台到 20 台。旗舰版与团队版覆盖 IPLC 专线、流媒体解锁和优先工单支持，适合不同规模的使用场景。",
+          "AI_VISUAL_TITLE": "三档订阅，覆盖日常与团队",
+          "AI_HIGHLIGHT_1": "100GB 起，多档流量可选",
+          "AI_HIGHLIGHT_2": "IPLC 专线优化游戏延迟",
+          "AI_HIGHLIGHT_3": "按年付费更省订阅成本",
+          "AI_FEATURES_INTRO": "围绕套餐档位、设备数量和订阅周期进行对比，可以更快找到适合的配置。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量选。",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，满足手机与电脑同时在线。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同系统的客户端对订阅导入方式有差异，可先确认设备类型再选择对应工具。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏加速，团队版面向多人共享和高带宽需求。三档均支持按月或按年付费。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择订阅到完成配置，按步骤操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据每月流量和在线设备数，在基础版、旗舰版和团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备的系统版本和客户端类型，核对订阅协议与节点线路是否匹配。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的文档导入订阅链接，完成节点选择后即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线和流媒体解锁；团队版每月 1000GB、20 台设备，提供 VIP 节点和定制路由。",
+          "AI_FAQ_QUESTION_2": "按年付能省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，相比按月支付，年付可降低整体订阅成本。",
+          "AI_FAQ_QUESTION_3": "支持哪些客户端？",
+          "AI_FAQ_ANSWER_3": "可在常见代理客户端中导入订阅，不同系统的客户端对订阅格式和导入方式有差异，建议先查看对应客户端的配置文档。",
+          "AI_FAQ_QUESTION_4": "多人使用选哪档合适？",
+          "AI_FAQ_ANSWER_4": "若设备较多或流量需求大，团队版支持 20 台设备同时在线和每月 1000GB 流量，并含 VIP 高带宽节点和企业定制路由选项。",
+          "AI_FAQ_QUESTION_5": "游戏加速有推荐套餐吗？",
+          "AI_FAQ_ANSWER_5": "旗舰版和团队版包含 IPLC 专线，针对游戏场景优化延迟，团队版还提供 VIP 专属节点，适合对网络稳定性要求较高的用户。",
+          "AI_CLOSING_TITLE": "选好套餐，按文档配置",
+          "AI_CLOSING_TEXT": "根据流量和设备数选定档位，依照客户端文档完成订阅导入即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wcbqg.cn",
+    "host": "wcbqg.cn"
+  },
+  "file_hashes": {
+    "index.html": "86b540730311bc67360d21d03e827cedf68156b000ceac43f6b9986aff51f5bb",
+    "sitemap.xml": "04c000b8b03fd9f8d3d698748b7c751933866b802404c906574bc42f1ea3d931",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "417084df9560069628615736c99b7dbe99341204cbf61dfd55a75c5c91e2c496",
+    "robots.txt": "8bd4a30c5be03bf58d9d479050bff8298d4d8ce0c636014e2f9e68eb8d81c600",
+    "26825f25e504a09cacdd64b00453aae3.txt": "23df2a478c4baaa1191a8ef11f5eb89a299c7494e4b68dc5673e69fc1181efb0"
+  },
+  "revision": "3e44f24764ffbcad23ad4fd2e67454d0c9c5ee72495dcb5ff8e43e3b34c2f4f2"
+}
